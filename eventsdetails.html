@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Details</title>
+
+<style>
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:Segoe UI, Arial, sans-serif;
+background:linear-gradient(to right,#eef2f7,#f8fafc);
+color:#1e293b;
+}
+
+/* ===== Layout ===== */
+.container{
+width:100%;
+min-height:100vh;
+}
+
+/* ===== Banner ===== */
+.banner{
+height:300px;
+background:linear-gradient(rgba(30,41,59,0.6),rgba(30,41,59,0.6)),
+url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+/* ===== Main Content ===== */
+.content{
+padding:50px 80px;
+}
+
+/* ===== Card Box ===== */
+.box{
+background:white;
+border-radius:16px;
+padding:35px;
+margin-bottom:40px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.title{
+font-size:26px;
+font-weight:700;
+margin-bottom:20px;
+color:#1e293b;
+}
+
+/* Meta */
+.meta{
+display:flex;
+gap:60px;
+margin-bottom:25px;
+font-size:16px;
+color:#475569;
+}
+
+.meta div{
+background:#f1f5f9;
+padding:12px 18px;
+border-radius:10px;
+}
+
+/* Description */
+.description{
+font-size:16px;
+line-height:1.7;
+color:#475569;
+}
+
+/* ===== Speaker Section ===== */
+.speaker{
+display:flex;
+gap:30px;
+margin-top:20px;
+align-items:flex-start;
+}
+
+.speaker-img{
+width:140px;
+height:140px;
+border-radius:12px;
+background:linear-gradient(135deg,#60a5fa,#2563eb);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:50px;
+color:white;
+box-shadow:0 8px 20px rgba(37,99,235,0.3);
+}
+
+.speaker-info h4{
+margin:0;
+font-size:20px;
+color:#1e293b;
+}
+
+.speaker-info p{
+font-size:16px;
+margin-top:12px;
+line-height:1.6;
+color:#475569;
+}
+
+/* ===== Related Events ===== */
+.related-title{
+font-size:24px;
+font-weight:700;
+margin:40px 0 20px;
+color:#1e293b;
+}
+
+.related-container{
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.related-grid{
+display:flex;
+gap:25px;
+}
+
+.related-card{
+flex:1;
+background:#f8fafc;
+border-radius:14px;
+padding:20px;
+transition:0.3s;
+box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+.related-card:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 25px rgba(0,0,0,0.1);
+}
+
+.related-img{
+height:130px;
+border-radius:12px;
+background:linear-gradient(135deg,#cbd5e1,#94a3b8);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+color:white;
+margin-bottom:15px;
+}
+
+.related-card h4{
+margin:0 0 10px 0;
+font-size:18px;
+color:#1e293b;
+}
+
+.related-card p{
+font-size:15px;
+margin:6px 0;
+color:#64748b;
+}
+
+/* Button */
+.view-btn{
+margin-top:12px;
+width:100%;
+padding:10px;
+background:linear-gradient(90deg,#2563eb,#1d4ed8);
+color:white;
+border:none;
+border-radius:10px;
+font-size:15px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 6px 15px rgba(37,99,235,0.3);
+}
+
+.view-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(37,99,235,0.4);
+}
+
+/* Footer */
+.footer{
+background:#1e293b;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Banner -->
+<div class="banner">
+Annual Alumni Reunion 2026
+</div>
+
+<div class="content">
+
+<!-- Event Details -->
+<div class="box">
+
+<div class="title">Event Overview</div>
+
+<div class="meta">
+<div>📅 12-22-2026</div>
+<div>⏰ 12:00 PM</div>
+<div>📍 College Auditorium</div>
+</div>
+
+<div class="description">
+Join us for the most anticipated event of the year — the Annual Alumni Reunion 2026! 
+This year marks our 50th anniversary, and we're planning an extraordinary celebration that brings together alumni from all batches and departments to reconnect, reminisce, and celebrate our shared heritage.
+
+<br><br>
+
+The reunion will feature keynote speeches from distinguished alumni leaders, interactive panel discussions on industry trends, networking sessions, cultural performances, and a grand dinner ceremony recognizing outstanding alumni achievements.
+
+<br><br>
+
+Whether you graduated last year or decades ago, this reunion offers a unique opportunity to strengthen bonds, reconnect with old friends, and expand your professional network.
+</div>
+
+</div>
+
+<!-- Speaker Section -->
+<div class="box">
+
+<div class="title">Keynote Speaker</div>
+
+<div class="speaker">
+
+<div class="speaker-img">👤</div>
+
+<div class="speaker-info">
+<h4>Dr. Rebecca Martinez</h4>
+<p><strong>Chief Technology Officer, Microsoft Corporation</strong></p>
+
+<p>
+Dr. Martinez is a distinguished alumna who has made significant contributions to cloud computing and artificial intelligence. 
+Her keynote address will focus on "The Future of Technology and Its Impact on Global Innovation."
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Related Events -->
+<div class="related-title">Related Events</div>
+
+<div class="related-container">
+
+<div class="related-grid">
+
+<div class="related-card">
+<div class="related-img">🎓</div>
+<h4>Career Mentorship Workshop</h4>
+<p>March 22, 2026 · Virtual Event</p>
+<p>Connect with industry leaders and gain valuable career insights.</p>
+<button class="view-btn">View Details</button>
+</div>
+
+<div class="related-card">
+<div class="related-img">🚀</div>
+<h4>Entrepreneurship Summit</h4>
+<p>April 10, 2026 · Innovation Center</p>
+<p>Learn from successful alumni entrepreneurs and pitch your ideas.</p>
+<button class="view-btn">View Details</button>
+</div>
+
+<div class="related-card">
+<div class="related-img">🤖</div>
+<h4>Tech Talk: AI & Future</h4>
+<p>April 18, 2026 · Conference Hall B</p>
+<p>Discussion on artificial intelligence and its impact on careers.</p>
+<button class="view-btn">View Details</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 Alumni Interaction & Management System. All rights reserved.
+</div>
+
+</body>
+</html>

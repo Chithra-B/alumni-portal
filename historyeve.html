@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events History</title>
+
+<style>
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:Segoe UI, Arial, sans-serif;
+background:linear-gradient(to right,#eef2f7,#f8fafc);
+color:#1e293b;
+}
+
+/* ===== Header ===== */
+.header{
+background:linear-gradient(90deg,#1e293b,#0f172a);
+color:white;
+padding:25px 50px;
+font-size:30px;
+font-weight:700;
+letter-spacing:0.5px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== Container ===== */
+.container{
+padding:60px 80px;
+}
+
+/* ===== Card Box ===== */
+.box{
+background:white;
+border-radius:16px;
+padding:40px;
+box-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Section Title */
+.section-title{
+font-size:22px;
+font-weight:600;
+margin-bottom:15px;
+color:#1e293b;
+}
+
+hr{
+border:none;
+height:2px;
+background:#e2e8f0;
+margin-bottom:30px;
+}
+
+/* ===== Table ===== */
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#f1f5f9;
+color:#334155;
+font-size:16px;
+padding:15px;
+text-align:left;
+border-bottom:2px solid #e2e8f0;
+}
+
+td{
+padding:15px;
+font-size:15px;
+border-bottom:1px solid #e2e8f0;
+color:#475569;
+}
+
+tr:hover{
+background:#f8fafc;
+transition:0.2s;
+}
+
+/* ===== RSVP Badges ===== */
+.rsvp{
+padding:6px 12px;
+border-radius:20px;
+font-size:13px;
+font-weight:600;
+color:white;
+display:inline-block;
+}
+
+/* Different Status Colors */
+.going{
+background:#2563eb;
+}
+
+.went{
+background:#16a34a;
+}
+
+.maybe{
+background:#f59e0b;
+}
+
+.upcoming{
+color:#2563eb;
+font-weight:600;
+}
+
+/* ===== Responsive Scroll ===== */
+.table-wrapper{
+overflow-x:auto;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+Events History
+</div>
+
+<div class="container">
+
+<div class="box">
+
+<div class="section-title">My Participation History</div>
+<hr>
+
+<div class="table-wrapper">
+<table>
+<tr>
+<th>Event Name</th>
+<th>Date</th>
+<th>Venue</th>
+<th>RSVP Status</th>
+<th>Attended</th>
+</tr>
+
+<tr>
+<td>Annual Alumni Reunion 2026</td>
+<td>March 15, 2026</td>
+<td>Main Campus</td>
+<td><span class="rsvp going">GOING</span></td>
+<td class="upcoming">Upcoming</td>
+</tr>
+
+<tr>
+<td>Annual Reunion 2025</td>
+<td>March 20, 2025</td>
+<td>Main Campus</td>
+<td><span class="rsvp went">WENT</span></td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Tech Summit 2024</td>
+<td>November 12, 2024</td>
+<td>Innovation Center</td>
+<td><span class="rsvp went">WENT</span></td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Career Fair 2024</td>
+<td>September 5, 2024</td>
+<td>Student Center</td>
+<td><span class="rsvp maybe">MAYBE</span></td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>Homecoming 2024</td>
+<td>March 18, 2024</td>
+<td>Main Campus</td>
+<td><span class="rsvp went">WENT</span></td>
+<td>Yes</td>
+</tr>
+
+</table>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
